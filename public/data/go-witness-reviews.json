@@ -10,7 +10,7 @@
   },
   {
     "reviewer": "stupendoussuperpowers",
-    "totalReviews": 22
+    "totalReviews": 26
   },
   {
     "reviewer": "mikhailswift",
@@ -546,6 +546,10 @@
       {
         "reviewer": "Vyom-Yadav",
         "count": 3
+      },
+      {
+        "reviewer": "stupendoussuperpowers",
+        "count": 4
       }
     ],
     "commenters": [
