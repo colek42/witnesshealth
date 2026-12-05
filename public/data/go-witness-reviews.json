@@ -2,19 +2,19 @@
     "reviewerStats": [
   {
     "reviewer": "jkjell",
-    "totalReviews": 114
+    "totalReviews": 113
   },
   {
     "reviewer": "Vyom-Yadav",
-    "totalReviews": 55
+    "totalReviews": 42
   },
   {
     "reviewer": "stupendoussuperpowers",
-    "totalReviews": 26
+    "totalReviews": 23
   },
   {
     "reviewer": "mikhailswift",
-    "totalReviews": 22
+    "totalReviews": 21
   },
   {
     "reviewer": "kusari-inspector",
@@ -43,12 +43,16 @@
   {
     "reviewer": "copilot-pull-request-reviewer",
     "totalReviews": 1
+  },
+  {
+    "reviewer": "JustinCappos",
+    "totalReviews": 1
   }
 ],
     "commenterStats": [
   {
     "commenter": "jkjell",
-    "totalComments": 65
+    "totalComments": 63
   },
   {
     "commenter": "dependabot",
@@ -56,19 +60,19 @@
   },
   {
     "commenter": "Vyom-Yadav",
-    "totalComments": 32
+    "totalComments": 21
   },
   {
     "commenter": "stupendoussuperpowers",
-    "totalComments": 17
+    "totalComments": 13
   },
   {
     "commenter": "mikhailswift",
-    "totalComments": 11
+    "totalComments": 10
   },
   {
     "commenter": "kusari-inspector",
-    "totalComments": 11
+    "totalComments": 9
   },
   {
     "commenter": "colek42",
@@ -109,15 +113,42 @@
 ],
     "prReviews": [
   {
+    "prNumber": 849,
+    "author": "stupendoussuperpowers",
+    "reviewers": [],
+    "commenters": []
+  },
+  {
+    "prNumber": 848,
+    "author": "stupendoussuperpowers",
+    "reviewers": [
+      {
+        "reviewer": "JustinCappos",
+        "count": 1
+      }
+    ],
+    "commenters": []
+  },
+  {
     "prNumber": 846,
     "author": "dmeibusch",
-    "reviewers": [],
+    "reviewers": [
+      {
+        "reviewer": "stupendoussuperpowers",
+        "count": 1
+      }
+    ],
     "commenters": []
   },
   {
     "prNumber": 844,
     "author": "RaphaelFakhri",
-    "reviewers": [],
+    "reviewers": [
+      {
+        "reviewer": "stupendoussuperpowers",
+        "count": 1
+      }
+    ],
     "commenters": []
   },
   {
@@ -555,11 +586,11 @@
     "commenters": [
       {
         "commenter": "Vyom-Yadav",
-        "count": 1
+        "count": 2
       },
       {
         "commenter": "stupendoussuperpowers",
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -2792,57 +2823,6 @@
       }
     ],
     "commenters": []
-  },
-  {
-    "prNumber": 630,
-    "author": "app/dependabot",
-    "reviewers": [
-      {
-        "reviewer": "jkjell",
-        "count": 1
-      }
-    ],
-    "commenters": []
-  },
-  {
-    "prNumber": 629,
-    "author": "Vyom-Yadav",
-    "reviewers": [
-      {
-        "reviewer": "Vyom-Yadav",
-        "count": 13
-      },
-      {
-        "reviewer": "mikhailswift",
-        "count": 1
-      },
-      {
-        "reviewer": "stupendoussuperpowers",
-        "count": 5
-      }
-    ],
-    "commenters": [
-      {
-        "commenter": "Vyom-Yadav",
-        "count": 12
-      },
-      {
-        "commenter": "jkjell",
-        "count": 2
-      },
-      {
-        "commenter": "kusari-inspector",
-        "count": 2
-      },
-      {
-        "commenter": "mikhailswift",
-        "count": 1
-      },
-      {
-        "commenter": "stupendoussuperpowers",
-        "count": 5
-      }
-    ]
   }
 ]
 }

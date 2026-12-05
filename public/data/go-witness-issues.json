@@ -1,6 +1,6 @@
 {
-    "openIssues": 33,
-    "closedIssues": 22,
+    "openIssues": 31,
+    "closedIssues": 24,
     "openPRs": 22,
     "monthlyClosed": [
   {
@@ -66,6 +66,10 @@
   {
     "month": "2026-10",
     "count": 1
+  },
+  {
+    "month": "2026-12",
+    "count": 2
   }
 ]
 }
