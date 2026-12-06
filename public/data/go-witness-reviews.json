@@ -33,6 +33,10 @@
     "totalReviews": 2
   },
   {
+    "reviewer": "JustinCappos",
+    "totalReviews": 2
+  },
+  {
     "reviewer": "manzil-infinity180",
     "totalReviews": 1
   },
@@ -42,10 +46,6 @@
   },
   {
     "reviewer": "copilot-pull-request-reviewer",
-    "totalReviews": 1
-  },
-  {
-    "reviewer": "JustinCappos",
     "totalReviews": 1
   }
 ],
@@ -64,7 +64,7 @@
   },
   {
     "commenter": "stupendoussuperpowers",
-    "totalComments": 13
+    "totalComments": 14
   },
   {
     "commenter": "mikhailswift",
@@ -115,7 +115,12 @@
   {
     "prNumber": 849,
     "author": "stupendoussuperpowers",
-    "reviewers": [],
+    "reviewers": [
+      {
+        "reviewer": "JustinCappos",
+        "count": 1
+      }
+    ],
     "commenters": []
   },
   {
@@ -590,7 +595,7 @@
       },
       {
         "commenter": "stupendoussuperpowers",
-        "count": 2
+        "count": 3
       }
     ]
   },
