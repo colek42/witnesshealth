@@ -64,7 +64,7 @@
   },
   {
     "commenter": "stupendoussuperpowers",
-    "totalComments": 14
+    "totalComments": 16
   },
   {
     "commenter": "mikhailswift",
@@ -2623,6 +2623,10 @@
       {
         "commenter": "mikhailswift",
         "count": 2
+      },
+      {
+        "commenter": "stupendoussuperpowers",
+        "count": 1
       }
     ]
   },
@@ -2674,7 +2678,12 @@
     "prNumber": 643,
     "author": "kriscoleman",
     "reviewers": [],
-    "commenters": []
+    "commenters": [
+      {
+        "commenter": "stupendoussuperpowers",
+        "count": 1
+      }
+    ]
   },
   {
     "prNumber": 642,
