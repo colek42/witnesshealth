@@ -103,6 +103,10 @@
     "totalComments": 1
   },
   {
+    "commenter": "kriscoleman",
+    "totalComments": 1
+  },
+  {
     "commenter": "arpitjain099",
     "totalComments": 1
   },
@@ -2679,6 +2683,10 @@
     "author": "kriscoleman",
     "reviewers": [],
     "commenters": [
+      {
+        "commenter": "kriscoleman",
+        "count": 1
+      },
       {
         "commenter": "stupendoussuperpowers",
         "count": 1
