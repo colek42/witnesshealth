@@ -6,7 +6,7 @@
   },
   {
     "reviewer": "mikhailswift",
-    "totalReviews": 27
+    "totalReviews": 26
   },
   {
     "reviewer": "colek42",
@@ -104,6 +104,17 @@
   }
 ],
     "prReviews": [
+  {
+    "prNumber": 840,
+    "author": "h4sec",
+    "reviewers": [],
+    "commenters": [
+      {
+        "commenter": "netlify",
+        "count": 1
+      }
+    ]
+  },
   {
     "prNumber": 837,
     "author": "app/dependabot",
@@ -3515,22 +3526,6 @@
         "commenter": "mikhailswift",
         "count": 4
       },
-      {
-        "commenter": "netlify",
-        "count": 1
-      }
-    ]
-  },
-  {
-    "prNumber": 611,
-    "author": "colek42",
-    "reviewers": [
-      {
-        "reviewer": "mikhailswift",
-        "count": 1
-      }
-    ],
-    "commenters": [
       {
         "commenter": "netlify",
         "count": 1
