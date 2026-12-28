@@ -2,7 +2,7 @@
     "reviewerStats": [
   {
     "reviewer": "jkjell",
-    "totalReviews": 111
+    "totalReviews": 109
   },
   {
     "reviewer": "Vyom-Yadav",
@@ -25,6 +25,10 @@
     "totalReviews": 3
   },
   {
+    "reviewer": "copilot-pull-request-reviewer",
+    "totalReviews": 2
+  },
+  {
     "reviewer": "bradbeck",
     "totalReviews": 2
   },
@@ -42,10 +46,6 @@
   },
   {
     "reviewer": "github-advanced-security",
-    "totalReviews": 1
-  },
-  {
-    "reviewer": "copilot-pull-request-reviewer",
     "totalReviews": 1
   }
 ],
@@ -116,6 +116,23 @@
   }
 ],
     "prReviews": [
+  {
+    "prNumber": 855,
+    "author": "VISHNU0906",
+    "reviewers": [],
+    "commenters": []
+  },
+  {
+    "prNumber": 854,
+    "author": "shengwei-peng",
+    "reviewers": [
+      {
+        "reviewer": "copilot-pull-request-reviewer",
+        "count": 1
+      }
+    ],
+    "commenters": []
+  },
   {
     "prNumber": 852,
     "author": "stupendoussuperpowers",
@@ -2810,28 +2827,6 @@
   },
   {
     "prNumber": 635,
-    "author": "app/dependabot",
-    "reviewers": [
-      {
-        "reviewer": "jkjell",
-        "count": 1
-      }
-    ],
-    "commenters": []
-  },
-  {
-    "prNumber": 634,
-    "author": "app/dependabot",
-    "reviewers": [
-      {
-        "reviewer": "jkjell",
-        "count": 1
-      }
-    ],
-    "commenters": []
-  },
-  {
-    "prNumber": 633,
     "author": "app/dependabot",
     "reviewers": [
       {
